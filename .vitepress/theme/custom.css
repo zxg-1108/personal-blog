@@ -1,0 +1,6 @@
+/* 自定义样式：通过覆盖 CSS 变量调整主题色，无需改框架代码 */
+:root {
+  --vp-c-brand-1: #2f6feb;
+  --vp-c-brand-2: #1a56d4;
+  --vp-c-brand-3: #1444ad;
+}
